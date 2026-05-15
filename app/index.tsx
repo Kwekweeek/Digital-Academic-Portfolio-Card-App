@@ -106,7 +106,7 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    backgroundColor: '#1e2e1e',
+    backgroundColor: '#fafffa',
   },
 
   // ── Card ──────────────────────────────────────────────

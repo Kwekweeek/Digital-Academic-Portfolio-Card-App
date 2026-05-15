@@ -6,7 +6,10 @@ import {
   Text,
   TouchableOpacity,
   View,
+  Image,
 } from 'react-native';
+
+
 
 const TABS = ['EXPERIENCE', 'CERTIFICATES & LICENSES', 'REVIEWS (3)'];
 
@@ -93,9 +96,10 @@ export default function PortfolioScreen() {
     <View style={styles.outerContainer}>
       {/* Hero Header */}
       <View style={styles.hero}>
-        <View style={styles.avatar}>
-          <Text style={styles.avatarText}>GV</Text>
-        </View>
+        <Image
+           source={require('../assets/images/mepf.png')}
+             style={styles.avatar}
+          />
 
         <Text style={styles.name}>Gerald Valiente</Text>
 
@@ -252,16 +256,17 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   avatar: {
-    width: 110,
-    height: 110,
-    borderRadius: 55,
-    backgroundColor: '#3a5c3a',
-    alignItems: 'center',
-    justifyContent: 'center',
-    borderWidth: 2,
-    borderColor: 'rgba(255,255,255,0.15)',
-    marginBottom: 14,
-  },
+  width: 110,
+  height: 110,
+  borderRadius: 55,
+  backgroundColor: '#3a5c3a',
+  alignItems: 'center',
+  justifyContent: 'center',
+  borderWidth: 2,
+  borderColor: 'rgba(255,255,255,0.15)',
+  marginBottom: 14,
+  overflow: 'hidden',  
+},
   avatarText: {
     color: 'rgba(255,255,255,0.9)',
     fontSize: 40,
